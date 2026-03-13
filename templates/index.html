@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+    <main class="app-container">
+        <section class="card">
+            <h1>Task Manager</h1>
+            <p class="subtitle">Simple and clean Flask task app</p>
+
+            <form id="task-form" class="task-form">
+                <div class="form-group">
+                    <label for="title">Title</label>
+                    <input type="text" id="title" placeholder="Enter task title" required />
+                </div>
+                <div class="form-group">
+                    <label for="description">Description</label>
+                    <textarea id="description" rows="3" placeholder="Enter task description"></textarea>
+                </div>
+                <div class="button-row">
+                    <button type="submit" id="add-btn">Add Task</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="card">
+            <h2>All Tasks</h2>
+            <div id="message" class="message"></div>
+            <ul id="task-list" class="task-list"></ul>
+        </section>
+    </main>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
